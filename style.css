@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  min-height: 100vh;
+  width: 100%;
+  min-height: 100vh;
+}
+main section {
+  height: 50%;
+  width: 100%;
+  padding: 80px 80px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+main section h1 {
+  font-weight: 700;
+  font-size: 80px;
+}
+main section p {
+  font-size: 30px;
+  text-align: center;
+}
+main .button {
+  height: 40px;
+  width: 100%;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+main .button .btn1, main .button .btn2 {
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  background-color: white;
+  cursor: pointer;
+}
+main .button .btn1 .btn1:hover, main .button .btn2 .btn1:hover {
+  background-color: green;
+}
+main .g1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 300px;
+  gap: 20px;
+  padding: 40px;
+}
+main .g1 .container1 {
+  background-image: url(https://images.unsplash.com/photo-1757638414247-a363b565d660?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDM3fFM0TUtMQXNCQjc0fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=600);
+  background-size: cover;
+  background-position: top;
+  border: 2px solid #101010;
+  border-radius: 10px;
+  padding: 20px;
+}
+main .g1 .container2 {
+  display: flex;
+  flex-direction: column;
+  gap: 160px;
+  background-color: silver;
+  border: 2px solid #101010;
+  border-radius: 10px;
+  padding: 20px;
+}
+main .g1 .container3 {
+  display: flex;
+  flex-direction: column;
+  gap: 160px;
+  background-color: silver;
+  border: 2px solid #101010;
+  border-radius: 10px;
+  padding: 20px;
+}/*# sourceMappingURL=style.css.map */

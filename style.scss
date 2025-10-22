@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+@mixin container() {
+   
+    border: 2px solid #101010;
+    border-radius: 10px;
+    padding: 20px;
+}
+@mixin button-hover() {
+    transition: all 0.3s ease;
+    
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+}
+
+
+main{
+    min-height: 100vh; 
+    width: 100%;
+    min-height: 100vh; 
+//    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+    section{
+        height: 50%;
+        width: 100%;
+        padding: 80px 80px;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+
+        h1{
+            font-weight: 700;
+            font-size: 80px;
+        }
+        
+        p{
+            font-size: 30px;
+            text-align: center;
+        }
+    }
+
+    .button{
+        height: 40px;
+        width: 100%;
+        padding: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+
+        .btn1, .btn2{
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+            background-color: white;
+            cursor: pointer;
+
+
+
+          
+        }
+
+        }
+    }
+    
+    .g1{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr; // Equal width columns
+        grid-template-rows: 300px; // Fixed height
+        gap: 20px; // Space between grid items
+        padding: 40px; // Padding around grid
+        
+        .container1 {
+            background-image: url(https://images.unsplash.com/photo-1757638414247-a363b565d660?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDM3fFM0TUtMQXNCQjc0fHxlbnwwfHx8fHw%3D&auto=format&fit=crop&q=60&w=600);
+            background-size: cover;
+            background-position: top;
+            
+           @include container()
+             
+          
+        }
+        .container2 {
+            display: flex;
+            // align-items: center;
+            // justify-content: center;
+            flex-direction: column;
+            gap: 160px;
+            background-color: silver;
+           
+            @include container()
+            
+          
+        }
+        .container3 {
+            display: flex;
+            // align-items: center;
+            // justify-content: center;
+            flex-direction: column;
+            gap: 160px;
+             background-color: silver;
+           @include container()
+          
+        }
+    }
+  
+
+}
